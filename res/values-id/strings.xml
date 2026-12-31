@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_label">Setelan</string>
+    <string name="settings_label_launcher">Setelan</string>
+    <string name="homepage_search">Cari Setelan</string>
+</resources>

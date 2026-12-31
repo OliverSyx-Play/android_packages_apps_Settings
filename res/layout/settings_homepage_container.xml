@@ -69,12 +69,41 @@
             android:id="@+id/app_bar_container"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
+            android:orientation="vertical"
             android:paddingTop="@dimen/search_bar_container_top_padding"
             android:paddingBottom="@dimen/settingslib_expressive_space_extrasmall4"
-            android:paddingStart="?android:attr/listPreferredItemPaddingStart"
-            android:paddingEnd="?android:attr/listPreferredItemPaddingEnd"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
             android:background="?android:attr/colorBackground">
+
+            <LinearLayout
+                android:id="@+id/homepage_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/homepage_title_margin_horizontal"
+                android:paddingEnd="@dimen/homepage_title_margin_horizontal"
+                android:paddingBottom="@dimen/homepage_title_margin_bottom">
+
+                <TextView
+                    android:id="@+id/homepage_title"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/settings_label"
+                    android:textAppearance="@style/TextAppearance.Settings.HomepageTitle"
+                    android:textColor="@color/settingslib_text_color_primary" />
+
+                <ImageView
+                    android:id="@+id/homepage_profile_icon"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:contentDescription="@string/settings_label"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_account_circle_24dp"
+                    android:tint="@color/settingslib_materialColorPrimary" />
+            </LinearLayout>
 
             <include layout="@layout/search_bar"/>
 

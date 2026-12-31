@@ -1255,4 +1255,11 @@
     <style name="SatelliteLandingPageTheme" parent="Theme.SubSettingsBase">
         <item name="android:forceDarkAllowed">true</item>
     </style>
+
+    <style name="TextAppearance.Settings.HomepageTitle" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">40sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
 </resources>
