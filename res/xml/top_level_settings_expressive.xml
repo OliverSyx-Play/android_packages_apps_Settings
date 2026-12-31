@@ -214,7 +214,7 @@
                 is ready to display user's accounts instead of AccountDashboardFragment. -->
         <com.android.settings.widget.HomepagePreference
             android:fragment="com.android.settings.backup.AccountsAndBackupDashboardFragment"
-            android:icon="@drawable/ic_settings_accounts_and_backup_expressive_and_backup"
+            android:icon="@drawable/ic_settings_accounts_and_backup_expressive"
             android:key="top_level_accounts_and_backup"
             android:order="-5"
             android:title="@string/accounts_and_backup_title"
@@ -271,4 +271,3 @@
             settings:controller="com.android.settings.support.SupportPreferenceController"/>
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 </PreferenceScreen>
-
